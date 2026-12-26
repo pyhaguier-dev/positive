@@ -1,0 +1,808 @@
+    <!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>>Positive State Activation | Feel Good Daily | Dopamine, Serotonin & Emotional Regulation Support</title>
+
+<style>
+html, body{
+    margin:0;
+    padding:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#000000;
+    font-family:Tahoma, Arial, sans-serif;
+    touch-action: none;
+    overscroll-behavior: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+#sphere{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+    pointer-events: none;
+    contain: strict;
+}
+
+/* Full-width GPU-composited colored bar */
+.sphereRow{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100vw;
+    white-space:nowrap;
+    will-change: transform;
+    backface-visibility: hidden;
+}
+
+/* Inner container providing safe 16px left/right margins */
+.sphereTrack{
+    position:relative;
+    width:calc(100vw - 32px);
+    height:100%;
+    margin:0 16px;
+}
+
+/* Harmonious jewel-toned text box holding glowing spectral text/glyphs */
+.sphereText{
+    position:absolute;
+    top:50%;
+    padding:1px 10px;
+    font-weight:bold;
+    letter-spacing:1.2px;
+    max-width:100%;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    text-shadow: 0 0 7px currentColor;
+}
+
+/* 7.83 Hz upward white photonic shimmer overlay */
+#schumannFlash {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #FFFFFF;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 40;
+    will-change: opacity;
+}
+
+#progToast {
+    position: fixed;
+    top: 20px;
+    right: 24px;
+    background: rgba(0, 0, 0, 0.88);
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
+    padding: 12px 24px;
+    border-radius: 24px;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    text-shadow: 0 0 8px currentColor;
+    white-space: nowrap;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div id="sphere"></div>
+
+<div id="schumannFlash"></div>
+<div id="progToast"></div>
+
+<script>
+// ======================================
+// 1. YOUR CUSTOM TEXT / AFFIRMATIONS
+// ======================================
+ const numbers = ["Daily Mood Elevation Dopamine Drive Emotional Reset Motivation Stress Regulation","There are days when nothing is seriously wrong — yet everything feels heavier.","You wake up without drive.","Things you normally enjoy feel less exciting.","Simple tasks require more effort.","Your mind gravitates toward irritation, stress, boredom, or negativity.","You know you could feel better,","but your brain seems stuck in the wrong state.","That is exactly what this advanced field addresses.","It works as a full-spectrum daily mood and motivation reset, targeting the major neurological,","emotional, stress-regulation, reward, and brain-body systems that influence how energized,","motivated, optimistic, interested, calm, and emotionally alive you feel.","The result is a shift toward a state where:","Your mood feels naturally brighter","Motivation comes more easily","Everyday activities feel more rewarding","Mental heaviness decreases","Stress loses some of its emotional grip","You feel more interested in doing things","Positive experiences register more strongly","Your mind becomes more flexible and less reactive","Energy and forward momentum return","You feel more like yourself again","This is not about producing artificial euphoria.","It is about restoring the biological and psychological conditions that allow positive mood, reward,","motivation, enjoyment, resilience, and emotional flexibility to function properly.","Think of it as:","RESET THE MOOD.","REACTIVATE THE REWARD SYSTEM.","RESTORE MOTIVATION.","REDUCE THE STRESS LOAD.","GET YOUR MIND MOVING FORWARD AGAIN.","HOW IT WORKS","Mood does not come from one chemical.","There is no single happiness molecule.","Your emotional state emerges from a network of interacting systems involving:","Dopamine","Serotonin","Reward circuitry","The prefrontal cortex","The amygdala","The hippocampus","The autonomic nervous system","The HPA stress axis","Cortisol regulation","Neuroplasticity","BDNF signaling","Circadian rhythms","Brain-body communication","Cognitive attention","Emotional learning","Immune and inflammatory signaling","This advanced field works","across these interconnected systems rather than focusing on only one pathway.","1. DOPAMINE DRIVE & REWARD CIRCUIT ACTIVATION","Dopamine is one of the most important neurotransmitters involved in:","Motivation","Goal pursuit","Reward anticipation","Curiosity","Effort","Behavioral activation","Learning from rewards","Wanting to take action","Feeling that something is worth pursuing","A major pathway involved is:","Ventral Tegmental Area → Nucleus Accumbens → Ventral Striatum → Prefrontal Cortex","Dopamine is often called the pleasure chemical, but its role goes much further.","It is heavily involved in the feeling of:","I want to do something.","This advanced field strengthens the motivational side of positive mood by","supporting healthier reward responsiveness and goal-directed drive.","RESULTS","Greater motivation","More interest in activities","Easier task initiation","Stronger curiosity","More willingness to move and act","Increased responsiveness to rewarding experiences","Less emotional flatness","Stronger forward momentum","2. REWARD SENSITIVITY RESTORATION","Stress and emotional exhaustion can reduce how strongly the brain responds to rewarding experiences.","Food tastes fine — but not exciting.","Music sounds normal — but does not hit.","Socializing feels like work.","Projects lose their appeal.","Things you normally enjoy feel strangely neutral.","This advanced field restores stronger responsiveness to everyday positive experiences.","You become more capable of noticing and emotionally registering:","Music","Food","Conversation","Exercise","Progress","Nature","Creativity","Social interaction","Entertainment","Small achievements","The result is a stronger sense that life contains things worth engaging with.","3. STRESS-AXIS RESET","One of the most important biological systems regulating stress is the:","HYPOTHALAMIC-PITUITARY-ADRENAL AXIS","Also known as the HPA axis.","During stress:","Hypothalamus → CRH → Pituitary → ACTH → Adrenal Glands → Cortisol","Cortisol is necessary.","It helps mobilize energy and prepares the body to respond to challenges.","The problem begins when the brain remains in a prolonged state of:","pressure, vigilance, tension and threat monitoring.","Persistent stress signaling can affect:","Mood","Sleep","Motivation","Reward sensitivity","Concentration","Energy","Emotional regulation","Cognitive flexibility","Irritability","This advanced field helps move the nervous system away from","unnecessary prolonged threat activation and toward recovery.","THE SHIFT","PRESSURE → RECOVERY","VIGILANCE → SAFETY","TENSION → REGULATION","EMOTIONAL OVERLOAD → CLARITY","Sometimes a better mood does not require adding more stimulation.","Sometimes the nervous system simply needs to stop acting as if something is wrong.","4. AUTONOMIC NERVOUS SYSTEM BALANCING","Your emotional state is strongly connected to your autonomic nervous system.","SYMPATHETIC ACTIVITY","Supports:","Alertness","Mobilization","Physical action","Fight-or-flight responses","Increased arousal","PARASYMPATHETIC ACTIVITY","Supports:","Recovery","Rest","Digestion","Restoration","Emotional settling","The goal is not to suppress one and maximize the other.","The goal is flexibility.","You should be able to activate when action is required","and recover when the challenge is over.","This advanced field improves that balance.","The target state is:","Calm enough to feel good.","Energized enough to act.","Not overstimulated.","Not sedated.","Balanced.","5. VAGAL & BRAIN-BODY REGULATION","The vagus nerve forms one of the major communication pathways","between the brain and the body.","It interacts with systems involved in:","Stress recovery","Parasympathetic activity","Heart regulation","Digestion","Interoception","Inflammatory signaling","Emotional processing","Your brain constantly receives information from your body.","This process is called interoception.","Physical tension, exhaustion, discomfort, stress,","and physiological arousal can all influence emotional experience.","This advanced field supports a calmer and more coherent brain-body state.","RESULTS","Greater internal calm","Less physical tension","Better emotional settling","Improved stress recovery","Greater sense of ease","More stable positive mood","The body becomes a better foundation for positive emotion","instead of continuously feeding stress back into the brain.","6. SEROTONERGIC EMOTIONAL REGULATION","Serotonin participates in:","Mood regulation","Emotional processing","Behavioral flexibility","Sleep","Appetite","Impulse regulation","Learning","Adaptation","Mood is not simply a matter of high serotonin or low serotonin.","Healthy mood depends on the interaction between serotonin, dopamine,","glutamate, GABA, stress hormones, neuroplasticity, sleep,","cognition, environment, and many other systems.","This advanced field supports balanced serotonergic signaling","within that larger emotional-regulation network.","RESULTS","Greater emotional stability","Improved emotional flexibility","Less unnecessary reactivity","More balanced responses to daily events","A steadier positive baseline","7. PREFRONTAL CORTEX & AMYGDALA REBALANCING","The amygdala helps detect emotionally significant and potentially threatening information.","The prefrontal cortex helps regulate:","Perspective","Planning","Emotional control","Cognitive flexibility","Decision-making","Reappraisal","Impulse control","During stress, emotional reactions can overpower higher-level regulation.","A minor inconvenience suddenly feels huge.","One negative thought generates another.","Small problems dominate your attention.","Your mind begins reacting instead of evaluating.","8. BREAKING NEGATIVE ATTENTION BIAS","Your mood changes what your brain notices.","When you are already in a negative state, your attention becomes more sensitive to:","Problems","Criticism","Mistakes","Rejection","Bad memories","Irritation","Uncertainty","Threat","This creates a self-reinforcing loop:","LOW MOOD","↓","NEGATIVE ATTENTION","↓","MORE NEGATIVE INFORMATION NOTICED","↓","STRONGER NEGATIVE EMOTIONAL RESPONSE","↓","EVEN LOWER MOOD","This advanced field breaks that loop.","Attention becomes more balanced.","Neutral situations feel neutral again.","Positive information becomes easier to notice.","Small inconveniences stop automatically becoming emotional events.","9. BDNF & NEUROPLASTICITY","Your brain is constantly adapting.","This ability is called neuroplasticity.","One important molecule involved in neuroplasticity is:","BRAIN-DERIVED NEUROTROPHIC FACTOR — BDNF","BDNF participates in:","Synaptic plasticity","Learning","Memory","Adaptation","Neuronal maintenance","Formation and strengthening of neural connections","Emotional patterns are also learned patterns.","The more often the brain repeats a state, the easier that state can become to reactivate.","This advanced field supports greater emotional adaptability","instead of allowing the brain to remain locked into one negative state.","RESULTS","Less emotional rigidity.","Faster emotional recovery.","Greater adaptability.","Stronger positive learning.","Easier transition between mental states.","10. HIPPOCAMPAL STRESS REGULATION","The hippocampus is important for:","Memory","Context","Emotional learning","Stress regulation","HPA-axis feedback","It helps your brain determine whether something happening now is actually dangerous or simply reminds you of something unpleasant from the past.","Under prolonged stress, past negative experiences can influence","how current situations are interpreted.","This advanced field supports healthier contextual processing.","The past becomes information.","It does not have to determine the emotional tone of the present.","11. NEUROIMMUNE & INFLAMMATORY BALANCE","The nervous and immune systems constantly communicate.","Inflammatory cytokines can influence neural systems involved in:","Motivation","Energy","Reward","Sleep","Appetite","Social behavior","This is one reason physical illness often produces:","Fatigue","Withdrawal","Reduced motivation","Less interest","Lower energy","This advanced field supports healthier neuroimmune balance","and reduces unnecessary stress-related physiological load.","That gives the brain a better environment for stable mood, motivation, and energy.","12. CIRCADIAN MOOD ALIGNMENT","Your internal biological clock influences:","Cortisol","Melatonin","Sleep","Alertness","Energy","Cognitive performance","Metabolism","Emotional regulation","Disrupted sleep timing and poor circadian alignment can","strongly affect how you feel during the day.","This advanced field reinforces a stronger daytime state:","WAKE.","ORIENT.","ENGAGE.","MOVE.","CREATE.","INTERACT.","This makes it especially useful during the morning or during a daytime energy and mood drop.","13. EMOTIONAL INERTIA RESET","A negative mood can keep itself alive long after the original cause disappears.","You wake up irritated.","Something small bothers you.","That reaction changes how you interpret the next event.","Another negative thought appears.","Then another.","Hours later, your entire day has inherited the emotional state you started with.","This is emotional inertia.","This advanced field acts as a pattern interrupt.","It breaks the assumption that:","Because I felt this way earlier, I must continue feeling this way now.","Your state can change.","Your nervous system can reset.","Your attention can shift.","The rest of the day does not need to inherit the first part of it.","14. POSITIVE AFFECT AMPLIFICATION","Positive emotion is not simply the absence of negativity.","Positive affect includes:","Interest","Enthusiasm","Amusement","Inspiration","Gratitude","Curiosity","Contentment","Hope","Excitement","Affection","This advanced field does two things simultaneously:","1. REDUCES UNNECESSARY NEGATIVE LOAD","and","2. INCREASES RECEPTIVITY TO POSITIVE EXPERIENCE","You are not merely trying to feel less bad.","You are restoring the ability to feel genuinely good, interested, engaged and alive.","15. MOTIVATIONAL PRIMING","Many people wait for motivation before taking action.","But motivation often increases after action has already begun.","This advanced field makes the first step easier.","Once the brain begins receiving feedback from progress, movement and reward, motivation builds further.","THE LOOP","ACTION","↓","PROGRESS","↓","REWARD","↓","DOPAMINE-RELATED MOTIVATIONAL SIGNALING","↓","GREATER MOTIVATION","↓","MORE ACTION","The hardest part is often starting.","This field helps create that start.","16. POSITIVE ANTICIPATION","A major part of positive mood comes from having something to look forward to.","The brain can generate reward-related activity not only when something pleasurable happens,","but also during anticipation.","Looking forward to:","A meal","Music","Exercise","Seeing someone","Finishing a project","Gaming","Travel","Creativity","Achieving a goal","can improve how the present moment feels.","This advanced field strengthens positive anticipation and the feeling that:","There are still things worth moving toward.","17. EMOTIONAL FLEXIBILITY & RESILIENCE","The goal is not permanent happiness.","Healthy emotions are dynamic.","Fear can protect you.","Sadness can help you process loss.","Anger can signal that something needs to change.","Fatigue tells you to recover.","The problem begins when an emotional state continues long after it has stopped being useful.","This advanced field improves emotional flexibility:","FEEL → PROCESS → RESPOND → RELEASE → RESET","Negative emotions can still exist.","They simply stop taking control of the entire day.","WHAT YOU CAN EXPECT","Common effects can include:","Brighter emotional baseline","Stronger motivation","Greater interest","More enjoyment","Better mental energy","Reduced emotional heaviness","Easier task initiation","Better stress recovery","More social openness","Less unnecessary irritability","More positive anticipation","Stronger reward sensitivity","Better emotional flexibility","Greater resilience","Clearer thinking","More engagement with life","BEST TIMES TO USE IT","Use this advanced field when you experience:","Low mood","Low motivation","Emotional flatness","Stress accumulation","Irritability","Mental fatigue","Lack of interest","Negative mental momentum","Afternoon crashes","Emotional exhaustion","Social withdrawal","Difficulty starting tasks","Reduced enjoyment","General mental heaviness","It also works well as a proactive daily reset before these states become stronger.","MORNING ACTIVATION","Morning is one of the strongest times to use it.","The emotional state you begin the day with can influence everything that follows.","Use it shortly after waking to create a clear psychological separation from yesterday.","YESTERDAY IS OVER.","RESET THE NERVOUS SYSTEM.","REOPEN THE REWARD SYSTEM.","ACTIVATE THE DAY.","START FROM A BETTER BASELINE.","BENEFITS AT A GLANCE","MOOD","Brighter emotional baseline","Increased positive affect","Greater enjoyment","Reduced emotional heaviness","Less unnecessary irritability","Stronger optimism","Greater emotional resilience","MOTIVATION & REWARD","Stronger reward responsiveness","Increased motivation","More initiative","Greater curiosity","Better goal-directed drive","Stronger behavioral activation","More positive anticipation","STRESS","Better stress recovery","Improved HPA-axis regulation","Reduced prolonged threat activation","Greater autonomic balance","Better parasympathetic recovery","Reduced physical tension","COGNITIVE","Greater mental clarity","Less repetitive negativity","Reduced negative attention bias","Better cognitive flexibility","Improved emotional perspective","Reduced rumination","NEUROPLASTICITY","Greater emotional adaptability","BDNF-related neuroplasticity support","Stronger positive reinforcement","Reduced emotional rigidity","Faster state shifting","DAILY ENERGY","Greater wakefulness","Better daytime engagement","Stronger mental energy","Better circadian alignment","More willingness to move and act","Continue with your day.","Let the shift express itself through your mood, behavior, motivation and emotional responses.","A bad hour does not need to become a bad day.","A stressful morning does not need to determine your evening.","A temporary lack of motivation does not mean your drive is gone.","Your brain is adaptive.","Your nervous system is dynamic.","Your emotional state is changeable.","Your reward system can become responsive again.","Your attention can shift.","Motivation can return.","Interest can return.","Enjoyment can return.","Forward momentum can return.","This advanced field gives your system a powerful daily push in that direction.","RESET THE MOOD.","REACTIVATE THE REWARD SYSTEM.","RESTORE THE DRIVE.","BREAK THE NEGATIVE LOOP.","LIGHTEN THE MIND.","RE-ENGAGE WITH LIFE.","Feel better. Think clearer. Move forward"]; 
+ 
+
+   
+
+// ======================================
+// 2. FONT / LIGHT-LANGUAGE MODES (ARROW UP/DOWN OR SWIPE UP/DOWN)
+// ======================================
+let currentFontModeIndex = 2; // 0 = Metatronic, 1 = Sacred Geometry, 2 = Standard Readable Text
+
+const fontModes = [
+    {
+        name: "1. Metatronic Light-Language",
+        fontFamily: "'Segoe UI Symbol', 'Apple Symbols', 'Noto Sans Symbols 2', Tahoma, sans-serif",
+        letterSpacing: "0.5px",
+        fontScale: 0.78,
+        map: {
+            A: "⍙", B: "⏣", C: "⊏", D: "⟐", E: "⫿", F: "⊩", G: "⎆",
+            H: "⫲", I: "⏐", J: "⏌", K: "⋊", L: "⏋", M: "⩔", N: "⩘",
+            O: "◎", P: "⍁", Q: "⍟", R: "⍾", S: "⩗", T: "⏉", U: "⨆",
+            V: "⩒", W: "⩖", X: "⨉", Y: "⩚", Z: "⩛",
+            "0": "◉", "1": "∣", "2": "⫯", "3": "⫰", "4": "⊞",
+            "5": "⧆", "6": "⎊", "7": "⎉", "8": "⧇", "9": "⎋"
+        }
+    },
+    {
+        name: "2. Sacred Geometry Cipher",
+        fontFamily: "'Segoe UI Symbol', 'Apple Symbols', 'Noto Sans Symbols 2', Tahoma, sans-serif",
+        letterSpacing: "0.5px",
+        fontScale: 0.78,
+        map: {
+            A: "△", B: "◈", C: "☾", D: "▷", E: "☰", F: "⚯", G: "⍟",
+            H: "⧓", I: "⏐", J: "⟓", K: "⧖", L: "◺", M: "⧊", N: "⟠",
+            O: "❂", P: "◰", Q: "◉", R: "⟞", S: "∽", T: "⊤", U: "⊔",
+            V: "▽", W: "⧍", X: "❖", Y: "⩣", Z: "⧋",
+            "0": "○", "1": "│", "2": "Ⅱ", "3": "Ⅲ", "4": "✛",
+            "5": "⬠", "6": "⬡", "7": "✦", "8": "∞", "9": "✺"
+        }
+    },
+    {
+        name: "3. Standard Readable Text",
+        fontFamily: "Tahoma, Arial, sans-serif",
+        letterSpacing: "0.5px",
+        fontScale: 1.0,
+        map: null
+    }
+];
+
+function formatDisplayText(str) {
+    const mode = fontModes[currentFontModeIndex];
+    if (!mode.map) return str;
+    return str.toUpperCase().split("").map(ch => mode.map[ch] || ch).join("");
+}
+
+function cycleFontMode(delta) {
+    currentFontModeIndex = (currentFontModeIndex + delta + fontModes.length) % fontModes.length;
+    sphereItems.forEach(item => { item.dirty = true; });
+    renderSphereGPU();
+}
+
+// ======================================
+// 3. 12 UPLIFTING MULTI-SPECTRUM PROGRAMS + HARMONIOUS COLORED TEXT BOXES
+// ======================================
+const defaultProgramSeconds = 151.7037037037037037037037037037;
+
+const programs = [
+    // 1. Root Chakra (Muladhara — Ruby, Crimson, Scarlet & Grounding Amber bars)
+    {
+        name: "1. Root Chakra (Muladhara)",
+        duration: 151.7037037037037037037037037037,
+        bg: "#B71C1C",
+        barColors: ["#B71C1C", "#D50000", "#FF1744", "#E65100", "#8E0000", "#FF5252"],
+        textBgColor: "#3B0014",
+        textColors: ["#FFFFFF", "#FFF59D", "#FFE082", "#FFCDD2", "#FFFF00"]
+    },
+    // 2. Sacral Chakra (Svadhisthana — Tangerine, Coral, Amber & Sunlit Apricot bars)
+    {
+        name: "2. Sacral Chakra (Svadhisthana)",
+        duration: 151.7037037037037037037037037037,
+        bg: "#E65100",
+        barColors: ["#E65100", "#FF6D00", "#FF9100", "#FF3D00", "#FFAB40", "#F57C00"],
+        textBgColor: "#4A1000",
+        textColors: ["#FFFFFF", "#FFFF8D", "#FFF9C4", "#84FFFF", "#FFE0B2"]
+    },
+    // 3. Solar Plexus Chakra (Manipura — Radiant Gold, Saffron, Lemon & Warm Honey bars)
+    {
+        name: "3. Solar Plexus Chakra (Manipura)",
+        duration: 151.7037037037037037037037037037,
+        bg: "#FBC02D",
+        barColors: ["#FBC02D", "#FFD600", "#FFEA00", "#FFC400", "#FFB300", "#FFF176"],
+        textBgColor: "#3D2600",
+        textColors: ["#FFFF00", "#FFFFFF", "#FFF9C4", "#84FFFF", "#FFE57F"]
+    },
+    // 4. Heart Chakra (Anahata — Bio-Emerald, Jade, Spring Lime & Rose-Heart bars)
+    {
+        name: "4. Heart Chakra (Anahata)",
+        duration: 151.7037037037037037037037037037,
+         bg: "#008947",
+        barColors: ["#008947", "#00C853", "#00E676", "#1DE9B6", "#64DD17", "#00BFA5"],
+        textBgColor: "#003B24",
+        textColors: ["#FFFFFF", "#FFFF8D", "#FF80AB", "#B9F6CA", "#FFF9C4"]
+    },
+    // 5. Throat Chakra (Vishuddha — Sky-Cyan, Cerulean, Aqua & Electric Turquoise bars)
+    {
+        name: "5. Throat Chakra (Vishuddha)",
+        duration: 151.7037037037037037037037037037,
+        bg: "#0277BD",
+        barColors: ["#0277BD", "#00B0FF", "#00E5FF", "#2979FF", "#00ACC1", "#40C4FF"],
+        textBgColor: "#002952",
+        textColors: ["#FFFFFF", "#FFFF8D", "#84FFFF", "#E1F5FE", "#FFE57F"]
+    },
+    // 6. Third Eye Chakra (Ajna — Royal Indigo, Ultramarine, Cobalt & Deep Sapphire bars)
+    {
+        name: "6. Third Eye Chakra (Ajna)",
+        duration: 151.7037037037037037037037037037,
+        bg: "#1A237E",
+        barColors: ["#1A237E", "#283593", "#304FFE", "#3949AB", "#536DFE", "#1565C0"],
+        textBgColor: "#0E0847",
+        textColors: ["#FFFFFF", "#84FFFF", "#EA80FC", "#FFFF8D", "#B388FF"]
+    },
+    // 7. Crown Chakra (Sahasrara — Imperial Violet, Amethyst, Orchid & Lotus-White bars)
+    {
+        name: "7. Crown Chakra (Sahasrara)",
+        duration: 151.7037037037037037037037037037,
+         bg: "#6A1B9A",
+        barColors: ["#6A1B9A", "#8E24AA", "#AA00FF", "#D500F9", "#7C4DFF", "#AB47BC"],
+        textBgColor: "#29004D",
+        textColors: ["#FFFFFF", "#FFFF8D", "#F3E5F5", "#84FFFF", "#FFE57F"]
+    }
+
+];
+// ======================================
+// 4. FIXED 24px / 36px PROPORTIONS & GPU DOM POOLING
+// ======================================
+const dnaStepFactors = [0.16180339887, 0.32360679774, 0.48541019661, 0.566311896045, 0.64721359548, 0.80901699435, 0.97082039322];
+
+
+let rowHeight = 36;
+let fontSize = 24;
+let levelCount = 33;
+
+let sphereItems = [];
+let sequenceDirection = 1;
+
+let phase = Math.PI;
+let currentProgramIndex = 0;
+let programRemainingSeconds = 0;
+let timerPaused = false;
+
+let colorIndex = 0;
+let barToggleIndex = 0;
+let stepCounter = 0;
+let previousDirection = -1;
+let lastFrameTime = 0;
+
+// 7.83 Hz SCHUMANN PULSE & WHITE FLASH SETTINGS
+//const schumannHz = 10000;
+//const pulseDepth = 0.4096;
+
+const schumannHz = 39170000;
+const pulseDepth = 0;
+//const schumannHz = 7.83;
+//const pulseDepth = 0.4096;
+
+//const schumannHz = 1.6180339887;
+//const pulseDepth = 0.00390625;
+//const pulseDepth = 0.0031602226341797;
+const flashPeak = 0;
+
+const sphereContainer = document.getElementById("sphere");
+const flashEl = document.getElementById("schumannFlash");
+const domPool = [];
+
+function getPooledNode() {
+    if (domPool.length > 0) {
+        const node = domPool.pop();
+        node.row.style.display = "block";
+        return node;
+    }
+    const row = document.createElement("div");
+    row.className = "sphereRow";
+
+    const track = document.createElement("div");
+    track.className = "sphereTrack";
+
+    const span = document.createElement("span");
+    span.className = "sphereText";
+
+    track.appendChild(span);
+    row.appendChild(track);
+    sphereContainer.appendChild(row);
+
+    return { row, span };
+}
+
+function releasePooledNode(node) {
+    if (!node) return;
+    node.row.style.display = "none";
+    domPool.push(node);
+}
+
+
+function updateResponsiveSizing() {
+ rowHeight = Math.max(27, Math.min(36, Math.round(window.innerHeight / 25)));
+    fontSize = Math.min(24, Math.round(rowHeight * (24 / 36)));
+    levelCount = Math.ceil(window.innerHeight / rowHeight) + 2;
+    sphereItems.forEach(item => { item.dirty = true; });
+}
+
+updateResponsiveSizing();
+window.addEventListener("resize", updateResponsiveSizing);
+
+let toastTimeout = null;
+
+function showProgramToast(label) {
+    const toast = document.getElementById("progToast");
+    if (!toast) return;
+    const prog = programs[currentProgramIndex];
+    toast.style.color = prog.textColors[0] || "#ffffff";
+    toast.style.borderColor = prog.barColors[0] || "rgba(255,255,255,0.45)";
+    toast.textContent = label || (prog.name + (timerPaused ? " [LOCKED]" : " [AUTO]"));
+    toast.style.opacity = "1";
+
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => {
+        toast.style.opacity = "0";
+    }, 1500);
+}
+
+function applyProgram(index) {
+    currentProgramIndex = (index + programs.length) % programs.length;
+    const prog = programs[currentProgramIndex];
+
+    programRemainingSeconds = prog.duration || defaultProgramSeconds;
+    document.body.style.backgroundColor = prog.bg;
+
+    sphereItems.forEach((item, idx) => {
+        item.barColor = prog.barColors[idx % prog.barColors.length];
+        item.textColor = prog.textColors[idx % prog.textColors.length];
+        item.dirty = true;
+    });
+}
+
+function nextIndex(i){ return (i + 1) % numbers.length; }
+function prevIndex(i){ return (i - 1 + numbers.length) % numbers.length; }
+function advanceIndex(i){ return sequenceDirection > 0 ? nextIndex(i) : prevIndex(i); }
+
+function createTopItem(){
+    let newIndex = sphereItems.length === 0 ? 0 : advanceIndex(sphereItems[0].index);
+    const prog = programs[currentProgramIndex];
+
+    const barColor = prog.barColors[barToggleIndex % prog.barColors.length];
+    const textColor = prog.textColors[colorIndex % prog.textColors.length];
+    const dnaFactor = dnaStepFactors[stepCounter % dnaStepFactors.length];
+    // Place flush 1.0 row directly above the current top row so zero black gaps ever appear
+    const startLevel = sphereItems.length === 0 ? -1 : (sphereItems[0].level - 1);
+
+    colorIndex++;
+    barToggleIndex++;
+    stepCounter++;
+
+    sphereItems.unshift({
+        index: newIndex,
+        value: String(numbers[newIndex]),
+        barColor: barColor,
+        textColor: textColor,
+        dnaFactor: dnaFactor,
+        level: -1,
+        node: getPooledNode(),
+        dirty: true
+    });
+}
+
+function renderSphereGPU(){
+    const prog = programs[currentProgramIndex];
+    const activeFont = fontModes[currentFontModeIndex];
+    const scaledFontSize = Math.round(fontSize * (activeFont.fontScale || 1.0));
+
+    for (let i = 0; i < sphereItems.length; i++) {
+        const item = sphereItems[i];
+        const { row, span } = item.node;
+
+        if (item.dirty) {
+            row.style.backgroundColor = item.barColor;
+            row.style.height = rowHeight + "px";
+
+            span.style.backgroundColor = prog.textBgColor;
+            span.style.color = item.textColor;
+            span.style.fontSize = scaledFontSize + "px";
+            span.style.fontFamily = activeFont.fontFamily;
+            span.style.letterSpacing = activeFont.letterSpacing;
+            span.textContent = formatDisplayText(item.value);
+
+            const pct = item.dnaFactor * 100;
+            span.style.left = pct + "%";
+            span.style.transform = "translate3d(-" + pct + "%, -50%, 0)";
+
+            item.dirty = false;
+        }
+
+        const y = -rowHeight / 2 + item.level * rowHeight;
+        row.style.transform = "translate3d(0, " + y + "px, 0)";
+    }
+}
+
+function moveForward(step) {
+    // Prevent single-frame overshoot during high pulse peaks
+    const safeStep = Math.min(0.85, step);
+
+    if (sphereItems.length === 0) {
+        createTopItem();
+    }
+
+    // Advance only the lead row, then lock every following row to exact 1.0 intervals
+    let leadLevel = sphereItems[0].level + safeStep;
+
+    // Spawn new flush top rows if leadLevel crossed 0
+    while (leadLevel > 0) {
+        leadLevel -= 1;
+        createTopItem();
+    }
+
+    // Re-index every row's exact level from leadLevel (zero floating-point drift ever!)
+    for (let i = 0; i < sphereItems.length; i++) {
+        sphereItems[i].level = leadLevel + i;
+    }
+
+    // Release rows that scrolled past the bottom edge
+    while (sphereItems.length > 0 && sphereItems[sphereItems.length - 1].level >= levelCount) {
+        releasePooledNode(sphereItems.pop().node);
+    }
+}
+
+function moveBackward(step) {
+    const safeStep = Math.min(0.85, step);
+
+    if (sphereItems.length === 0) {
+        createTopItem();
+    }
+
+    // Move lead row upward, then lock every following row to exact 1.0 intervals
+    let leadLevel = sphereItems[0].level - safeStep;
+
+    for (let i = 0; i < sphereItems.length; i++) {
+        sphereItems[i].level = leadLevel + i;
+    }
+
+    // Release rows that scrolled completely past the top edge
+    while (sphereItems.length > 0 && sphereItems[0].level < -1) {
+        releasePooledNode(sphereItems.shift().node);
+    }
+
+    // Spawn new flush bottom rows whenever the bottom row moves above levelCount - 1
+    while (sphereItems.length === 0 || sphereItems[sphereItems.length - 1].level < levelCount - 1) {
+        const prog = programs[currentProgramIndex];
+        const newIndex = sphereItems.length === 0 ? 0 : advanceIndex(sphereItems[sphereItems.length - 1].index);
+
+        const barColor = prog.barColors[barToggleIndex % prog.barColors.length];
+        const textColor = prog.textColors[colorIndex % prog.textColors.length];
+        const dnaFactor = dnaStepFactors[stepCounter % dnaStepFactors.length];
+
+        const bottomLevel = sphereItems.length === 0
+            ? (levelCount - 1)
+            : (sphereItems[sphereItems.length - 1].level + 1);
+
+        colorIndex++;
+        barToggleIndex++;
+        stepCounter++;
+
+        sphereItems.push({
+            index: newIndex,
+            value: String(numbers[newIndex]),
+            barColor: barColor,
+            textColor: textColor,
+            dnaFactor: dnaFactor,
+            level: bottomLevel,
+            node: getPooledNode(),
+            dirty: true
+        });
+    }
+}
+
+// ======================================
+// 528 Hz + OPTIONAL ISOCHRONIC PULSE AUDIO ENGINE
+// ======================================
+let audioCtx = null;
+let carrierOsc = null;
+let pulseGain = null;
+let lfoOsc = null;
+let lfoDepthGain = null;
+let masterGain = null;
+let isAudioPlaying = false;
+
+
+//const carrierHz = 1.6180339887; 
+const carrierHz = 0;
+//const isochronicHz = 1.6180339887;    // Set to 0 for steady continuous 528 Hz tone; set > 0 (e.g., 7.83) for isochronic pulse
+const isochronicHz =  0;
+const isochronicDepth = 0.24; // Pulse depth from 0.0 to 1.0 (0.85 = deep rhythmic pulse, 0.5 = gentle shimmer)
+const audioVolume = 0.0005;     // Master volume (0.05 = soft, 0.15 = louder)
+
+function initAudio528() {
+    if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContext();
+        const now = audioCtx.currentTime;
+
+        // 1. Main 528 Hz sine carrier
+        carrierOsc = audioCtx.createOscillator();
+        carrierOsc.type = "sine";
+        carrierOsc.frequency.setValueAtTime(carrierHz, now);
+
+        // 2. Isochronic pulse modulation stage
+        pulseGain = audioCtx.createGain();
+
+        if (isochronicHz > 0) {
+            // Oscillates smoothly around a center gain so volume pulses cleanly at isochronicHz
+            const centerLevel = 1.0 - (isochronicDepth * 0.5);
+            pulseGain.gain.setValueAtTime(centerLevel, now);
+
+            lfoOsc = audioCtx.createOscillator();
+            lfoOsc.type = "sine";
+            lfoOsc.frequency.setValueAtTime(isochronicHz, now);
+
+            lfoDepthGain = audioCtx.createGain();
+            lfoDepthGain.gain.setValueAtTime(isochronicDepth * 0.5, now);
+
+            lfoOsc.connect(lfoDepthGain);
+            lfoDepthGain.connect(pulseGain.gain);
+            lfoOsc.start();
+        } else {
+            // isochronicHz === 0 -> Flat unity gain (1.0) for steady, continuous 528 Hz tone
+            pulseGain.gain.setValueAtTime(1.0, now);
+        }
+
+        // 3. Master volume & smooth fade-in/fade-out stage
+        masterGain = audioCtx.createGain();
+        masterGain.gain.setValueAtTime(0.0001, now);
+
+        carrierOsc.connect(pulseGain);
+        pulseGain.connect(masterGain);
+        masterGain.connect(audioCtx.destination);
+        carrierOsc.start();
+    }
+}
+
+async function setAudioState(shouldPlay, showToast = true) {
+    initAudio528();
+
+    if (audioCtx.state === "suspended") {
+        try {
+            await audioCtx.resume();
+        } catch (e) {
+            return false;
+        }
+    }
+
+    if (audioCtx.state !== "running") {
+        return false;
+    }
+
+    const now = audioCtx.currentTime;
+    masterGain.gain.cancelScheduledValues(now);
+
+    if (shouldPlay) {
+        masterGain.gain.setValueAtTime(Math.max(0.0001, masterGain.gain.value), now);
+        masterGain.gain.exponentialRampToValueAtTime(audioVolume, now + 0.5);
+        isAudioPlaying = true;
+        if (showToast) showProgramToast("AUDIO: ON");
+    } else {
+        masterGain.gain.setValueAtTime(Math.max(0.0001, masterGain.gain.value), now);
+        masterGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.5);
+        isAudioPlaying = false;
+        if (showToast) showProgramToast("AUDIO: OFF");
+    }
+    return true;
+}
+
+function toggleAudio528() {
+    setAudioState(!isAudioPlaying, true);
+}
+
+// Auto-unlock fallback: if browser blocks sound on load, starts automatically on your very first tap/key
+let userManuallyMuted = false;
+
+function unlockAutoAudio() {
+    if (!isAudioPlaying && !userManuallyMuted) {
+        setAudioState(true, false);
+    }
+}
+
+document.addEventListener("click", unlockAutoAudio, { once: true });
+document.addEventListener("touchstart", unlockAutoAudio, { once: true });
+document.addEventListener("keydown", (e) => {
+    if (e.key !== "m" && e.key !== "M") {
+        unlockAutoAudio();
+    }
+}, { once: true });
+
+// ======================================
+// 5. MAIN ANIMATION LOOP
+// ======================================
+function loop(timestamp){
+    if (!lastFrameTime) lastFrameTime = timestamp;
+    const dt = Math.min(50, timestamp - lastFrameTime);
+    lastFrameTime = timestamp;
+
+    if (!timerPaused) {
+        programRemainingSeconds -= dt / 1000;
+        if (programRemainingSeconds <= 0) {
+            applyProgram(currentProgramIndex + 1);
+        }
+    }
+
+    const frameScale = dt / (1000 / 60);
+    const cycleDuration = 151.7037037037037037037037037037;
+    const deltaPhase = ((1.1851851851851851851851851851852 * Math.PI) / (cycleDuration * 60)) ;
+
+    phase += deltaPhase;
+
+    const wave = Math.sin(phase);
+    const direction = wave >= 0 ? 1 : -1;
+    if(direction !== previousDirection){ sequenceDirection *= -1; }
+    previousDirection = direction;
+
+    const speed = Math.abs(wave);
+    const equivalentInterval = 148.14814814814814814814814814815 - speed * (148.14814814814814814814814814815 - 74.074074074074074074074074074074);
+    const baseStep = (30 / equivalentInterval) ;
+
+
+    const beatWave = Math.sin(2 * Math.PI * schumannHz * (timestamp / 1000));
+    const step = baseStep * (1 + pulseDepth * beatWave);
+
+    // 7.83 Hz upward white photonic shimmer
+    flashEl.style.opacity = Math.max(0, beatWave) * flashPeak;
+
+    if(direction > 0){ moveForward(step); } else { moveBackward(step); }
+
+    renderSphereGPU();
+    requestAnimationFrame(loop);
+}
+
+// ======================================
+// 6. KEYBOARD & 4-WAY MOBILE SWIPE CONTROLS
+// ======================================
+document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") {
+        timerPaused = true;
+        applyProgram(currentProgramIndex + 1);
+        showProgramToast();
+    } else if (e.key === "ArrowLeft") {
+        timerPaused = true;
+        applyProgram(currentProgramIndex - 1);
+        showProgramToast();
+    } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        cycleFontMode(-1);
+        showProgramToast(fontModes[currentFontModeIndex].name);
+    } else if (e.key === "ArrowDown") {
+        e.preventDefault();
+        cycleFontMode(1);
+        showProgramToast(fontModes[currentFontModeIndex].name);
+    } else if (e.code === "Space") {
+        e.preventDefault();
+        timerPaused = !timerPaused;
+        showProgramToast();
+    }   else if (e.key === "m" || e.key === "M") {
+        e.preventDefault();
+         userManuallyMuted = isAudioPlaying;
+        toggleAudio528();
+    }
+
+});
+
+
+
+function enterFullscreen() {
+    if (!isAudioPlaying && !userManuallyMuted) {
+        setAudioState(true, false);
+    }
+    if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen().catch(() => {});
+    }
+}
+  
+let swipeStartX = 0;
+let swipeStartY = 0;
+let isSwiping = false;
+let tapCount = 0;
+let tapTimer = null;
+const swipeThreshold = 35;
+
+window.addEventListener("touchstart", (e) => {
+    if (e.touches.length === 1) {
+        swipeStartX = e.touches[0].clientX;
+        swipeStartY = e.touches[0].clientY;
+        isSwiping = true;
+    }
+}, { passive: false });
+
+window.addEventListener("touchmove", (e) => {
+    if (!isSwiping) return;
+    e.preventDefault();
+}, { passive: false });
+
+window.addEventListener("touchend", (e) => {
+    if (!isSwiping || e.changedTouches.length === 0) return;
+    isSwiping = false;
+
+    const endX = e.changedTouches[0].clientX;
+    const endY = e.changedTouches[0].clientY;
+
+    const dx = endX - swipeStartX;
+    const dy = endY - swipeStartY;
+
+    // 1. Horizontal Swipe -> Change Color Program & Lock
+    if (Math.abs(dx) > swipeThreshold && Math.abs(dx) > Math.abs(dy)) {
+        timerPaused = true;
+        if (dx < 0) {
+            applyProgram(currentProgramIndex + 1);
+        } else {
+            applyProgram(currentProgramIndex - 1);
+        }
+        showProgramToast();
+        return;
+    }
+
+    // 2. Vertical Swipe -> Change Font / Light-Language Mode
+    if (Math.abs(dy) > swipeThreshold && Math.abs(dy) >= Math.abs(dx)) {
+        if (dy < 0) {
+            cycleFontMode(1);
+        } else {
+            cycleFontMode(-1);
+        }
+        showProgramToast(fontModes[currentFontModeIndex].name);
+        return;
+    }
+
+    // 3. Single / Double / Triple Tap Detection
+    if (Math.abs(dx) < 15 && Math.abs(dy) < 15) {
+        enterFullscreen();
+        tapCount++;
+        clearTimeout(tapTimer);
+
+        if (tapCount === 3) {
+            // Triple-Tap (3 quick taps) -> Toggle 528 Hz Audio ON/OFF
+            tapCount = 0;
+            userManuallyMuted = isAudioPlaying;
+            toggleAudio528();
+        } else {
+            tapTimer = setTimeout(() => {
+                if (tapCount === 2) {
+                    // Double-Tap (2 quick taps) -> Pause/Resume Program Timer
+                    timerPaused = !timerPaused;
+                    showProgramToast();
+                }
+                tapCount = 0;
+            }, 350);
+        }
+    }
+}, { passive: false });
+
+
+window.addEventListener("click", enterFullscreen, { once: true });
+
+window.addEventListener("load", ()=>{
+    keepScreenAwake();
+ setAudioState(true, false);
+    updateResponsiveSizing();
+    applyProgram(0);
+    createTopItem();
+    sphereItems[0].level = levelCount - 1;
+    phase = Math.PI;
+    renderSphereGPU();
+    requestAnimationFrame(loop);
+});
+
+let wakeLock = null;
+
+async function keepScreenAwake() {
+    try {
+        wakeLock = await navigator.wakeLock.request("screen");
+    } catch (err) {}
+}
+
+document.addEventListener("visibilitychange", async () => {
+    if (wakeLock !== null && document.visibilityState === "visible") {
+        await keepScreenAwake();
+    }
+});
+</script>
+
+</body>
+</html>  
